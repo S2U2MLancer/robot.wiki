@@ -1,1 +1,4 @@
-### TODO
+工程配置：
+- `setting->edit->codestyle->java` 导入s2u2m-code-style.xml
+- 安装idea plug: checkstyle
+- checksytle导入s2u2m-javastyle-checks.xml
